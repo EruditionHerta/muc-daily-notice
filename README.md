@@ -32,6 +32,8 @@
 把下面这段提示词复制给任意多模态 AI Agent（WorkBuddy、Claude Code、Codex、Cursor 等），它会先向你索取必需信息，再自行完成配置并跑通，无需手动照着步骤操作：
 
 ```text
+把这个仓库`https://github.com/EruditionHerta/muc-daily-notice`克隆下来
+
 请阅读本仓库的 AGENTS.md，帮我从零配置并跑通 muc-daily：
 1. 先向我询问三项必填信息：①中央民族大学统一身份认证账号和密码；②用户画像（年级、专业、当前阶段、关注方向等，用于邮件「与你相关」速览）；③如果使用 WorkBuddy 推送日报，还要问收件邮箱。我未提供的信息不要臆测，也不要套用默认值。
 2. 参照 .env.example 创建 .env 并填入账号密码，用 uv sync 安装依赖，运行 status 验证登录。
