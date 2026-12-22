@@ -1,0 +1,26 @@
+[project]
+name = "muc-daily"
+version = "0.1.0"
+description = "中央民族大学信息门户通知日报：抓取通知、交给多模态 Agent 读图写要点、生成每日 Markdown 日报"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "gmssl>=3.2.2",
+    "httpx>=0.29.0",
+    "markdownify>=1.2.4",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+muc-daily = "muc_daily:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
